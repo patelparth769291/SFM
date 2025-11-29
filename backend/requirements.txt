@@ -1,0 +1,23 @@
+# Smart File Manager Server Requirements
+# Enhanced with encryption support
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# CORS support
+fastapi-cors==0.0.6
+
+# File type detection (optional but recommended)
+python-magic==0.4.27
+python-magic-bin==0.4.14  # Windows binary
+
+# Encryption support
+cryptography==41.0.7
+
+# Logging and monitoring
+python-json-logger==2.0.7
+
+# Utilities
+python-dateutil==2.8.2

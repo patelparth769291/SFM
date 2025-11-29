@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Smart File Manager</string>
+    <string name="files_count">Files: %d</string>
+    <string name="upload_stats" formatted="false">Pending: %d | Uploading: %d\nCompleted: %d | Failed: %d</string>
+    <string name="auto_upload_on">Auto-upload: ON</string>
+    <string name="auto_upload_off">Auto-upload: OFF</string>
+    <string name="policy_validation_status">✅ Policy validation</string>
+    <string name="upload_statistics_title">Upload Statistics</string>
+    <string name="upload_statistics_message" formatted="false">📊 Upload Statistics\n\nActive uploads: %d\nCompleted uploads: %d\nAuto-upload: %s\n\nFeatures:\n✅ Resumable uploads\n✅ Network resilience\n✅ Chunked upload (10MB)\n✅ SHA-256 checksum\n%s</string>
+</resources>
